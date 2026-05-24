@@ -1,0 +1,13 @@
+# Core ML & Data
+numpy
+pandas
+scikit-learn
+xgboost
+torch
+shap
+
+# Dashboard
+streamlit
+
+# Live packet capture (Windows: also install Npcap from https://npcap.com)
+scapy

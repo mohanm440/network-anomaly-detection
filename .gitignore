@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs and Editors
+.vscode/
+.idea/
+
+# Sensitive Information & Credentials
+.env
+.env.*
+*.env
+*.pem
+*.key
+*secrets*
+*credentials*
+*password*
+*token*
+config.json
+
+# Large logs and generated debug files
+capture_debug.log
+err.log
+active_interfaces.txt
+iface_results.txt
+preprocess_log.txt
+
+# Local training and capture data
+data/
